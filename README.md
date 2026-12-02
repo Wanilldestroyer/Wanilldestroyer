@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @Wanilldestroyer
 - 👀 I’m interested in #programming and #modding
 - 🌱 I’m currently learning #Python
-- 😯 I'm currently modify Starsector on #Java
+- 😯 I'm currently not modded Starsector on #Java
 - 💞️ I’m looking to collaborate on small indie startup
 - 📫 How to reach me [...](https://vk.com/ifilippov2014)
 - 😎 See other good creators, like #AtsushiSakai or #niatahl on #Github!
